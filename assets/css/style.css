@@ -396,6 +396,11 @@ a:focus-visible {
   font-size: 0.95rem;
 }
 
+.journal-quartile {
+  color: #b91c1c;
+  font-weight: 700;
+}
+
 .experience-card {
   padding: 27px;
 }
