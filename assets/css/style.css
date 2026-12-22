@@ -107,30 +107,13 @@ a:focus-visible {
 }
 
 .hero {
-  position: relative;
-  overflow: hidden;
   color: white;
   background:
-    radial-gradient(circle at 82% 22%, rgba(112, 160, 255, 0.42), transparent 25%),
-    radial-gradient(circle at 9% 83%, rgba(236, 185, 121, 0.25), transparent 26%),
-    linear-gradient(125deg, #14213c 0%, #1a3f78 52%, #2855a6 100%);
-}
-
-.hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  opacity: 0.13;
-  background-image:
-    linear-gradient(rgba(255,255,255,.35) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.35) 1px, transparent 1px);
-  background-size: 58px 58px;
-  mask-image: linear-gradient(to bottom, black, transparent 90%);
+    linear-gradient(90deg, rgba(1, 12, 36, 0.55) 35%, transparent 75%),
+    #010c24 url("../images/phase-space.png") 70% center / cover no-repeat;
 }
 
 .hero-inner {
-  position: relative;
-  z-index: 1;
   width: min(calc(100% - 40px), var(--max-width));
   margin: 0 auto;
   padding: 94px 0 104px;
@@ -160,7 +143,7 @@ a:focus-visible {
 }
 
 .hero-summary {
-  max-width: 770px;
+  max-width: min(680px, 60vw);
   margin: 0;
   color: #ebf1ff;
   font-size: clamp(1.04rem, 2vw, 1.28rem);
@@ -270,15 +253,6 @@ a:focus-visible {
 
 .section p:last-child {
   margin-bottom: 0;
-}
-
-.opportunity-note {
-  margin-top: 24px;
-  padding: 14px 17px;
-  border-left: 4px solid var(--accent);
-  border-radius: 0 10px 10px 0;
-  background: var(--accent-soft);
-  font-weight: 700;
 }
 
 .interest-grid {
@@ -841,6 +815,16 @@ a:focus-visible {
 }
 
 @media (max-width: 900px) {
+  .hero {
+    background-image:
+      linear-gradient(90deg, rgba(1, 12, 36, 0.8), rgba(1, 12, 36, 0.45)),
+      url("../images/phase-space.png");
+  }
+
+  .hero-summary {
+    max-width: 620px;
+  }
+
   .content-grid {
     grid-template-columns: 1fr;
   }
